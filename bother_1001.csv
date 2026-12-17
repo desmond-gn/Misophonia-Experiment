@@ -1,0 +1,16 @@
+Trial,First,Second,Response,Winner
+1,drinking,rain,1,drinking
+2,typing,rain,1,typing
+3,baby_crying,drinking,1,baby_crying
+4,baby_crying,typing,1,baby_crying
+5,rain,coughing,2,coughing
+6,baby_crying,breathing,1,baby_crying
+7,typing,breathing,2,breathing
+8,coughing,baby_crying,2,baby_crying
+9,baby_crying,rain,1,baby_crying
+10,coughing,drinking,1,coughing
+11,breathing,coughing,2,coughing
+12,drinking,breathing,2,breathing
+13,breathing,rain,1,breathing
+14,typing,coughing,2,coughing
+15,typing,drinking,2,drinking
